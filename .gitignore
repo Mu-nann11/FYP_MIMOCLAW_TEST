@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data & results (large files, mount as volumes)
+data/
+results/
+Raw_Data/
+fiji_cache/
+
+# Conda / Micromamba
+.conda/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+*.log
+
+# Config with secrets (if any)
+.env
+
+# Fiji config (user-specific, mount separately)
+fiji_config.json
+
+# Torch / ML model caches
+.cache/
+.cellpose/
